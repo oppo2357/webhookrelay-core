@@ -1,5 +1,7 @@
 # webhookrelay-core
 
+[![CI](https://github.com/oppo2357/webhookrelay-core/actions/workflows/ci.yml/badge.svg)](https://github.com/oppo2357/webhookrelay-core/actions/workflows/ci.yml)
+
 Zero-dependency TypeScript core library for **RFC 9421 HTTP Message Signatures** (`ed25519` & `hmac-sha256`) and **RFC 9530 `Content-Digest`** webhook verification.
 
 - **Interactive Browser Studio (Try Live):** [WebhookRelay Interactive Studio](https://oppo2357.github.io/neon-forge-arcade/webhookrelay/?ref=github-webhookrelay-core)
